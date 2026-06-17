@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Escape Room</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Main Page -->
+    <div id="main-page">
+        <!-- Header Section -->
+        <header>
+            <div class="hero-copy">
+                <p class="eyebrow">Live online puzzle rooms</p>
+                <h1>Unlock Your Escape</h1>
+                <h2>Plan a team session, crack themed rooms, and climb the leaderboard from anywhere.</h2>
+                <div class="hero-actions">
+                    <button type="button" class="hero-btn primary" data-section-target="rooms">Browse Rooms</button>
+                    <button type="button" class="hero-btn secondary" data-section-target="join">Join a Room</button>
+                </div>
+            </div>
+            <div class="hero-panel" aria-label="Featured escape room details">
+                <span class="status-pill">Now booking</span>
+                <h3>6 themed adventures</h3>
+                <p>Timed sessions, private room codes, reviews, and leaderboard runs stay ready for your crew.</p>
+                <div class="hero-stats">
+                    <span><strong>45-65</strong> min rooms</span>
+                    <span><strong>6</strong> player max</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <ul>
+                <li><a href="#" data-section="main-content">Home</a></li>
+                <li><a href="#" data-section="about">About</a></li>
+                <li><a href="#" data-section="rooms">Rooms</a></li>
+                <li><a href="#" data-section="leaderboard">Leaderboard</a></li>
+                <li><a href="#" data-section="join">Join a Room</a></li>
+            </ul>
+        </nav>
+
+        <!-- Section Containers -->
+        <main>
+
+            <!-- Main Content Section -->
+            <section id="main-content" class="section active">
+                <div class="section-intro">
+                    <p class="eyebrow">Start here</p>
+                    <h3>Virtual escape rooms that feel organized, fast, and ready to play.</h3>
+                    <p>Dive into an immersive experience where challenges and mysteries await. Test your skills, compete with others, and enjoy the adventure of a lifetime!</p>
+                </div>
+
+                <!-- Demo Videos Heading -->
+                <div class="section-intro compact">
+                    <p class="eyebrow">Watch first</p>
+                    <h2 class="demo-heading">Demo Videos</h2>
+                </div>
+
+                <div class="video-grid" id="video-grid">
+                    <p class="empty-state">Loading demo videos...</p>
+                </div>
+
+                <!-- Review Section -->
+                <div id="reviews" class="reviews-section">
+                    <div class="section-intro compact">
+                        <p class="eyebrow">Player notes</p>
+                        <h3>User Reviews</h3>
+                    </div>
+
+                    <!-- Review Boxes -->
+                    <div class="reviews-grid" id="reviews-grid">
+                        <!-- Review 1 -->
+                        <div class="review-card">
+                            <h4>John Doe</h4>
+                            <p><strong>Rating:</strong> ★★★★☆</p>
+                            <p>"This escape room is amazing! The puzzles were challenging but fun, and the atmosphere was so immersive. Highly recommend!"</p>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="review-card">
+                            <h4>Jane Smith</h4>
+                            <p><strong>Rating:</strong> ★★★★★</p>
+                            <p>"Had a blast! The teamwork required for the puzzles made it so much more enjoyable. Can't wait for the next one!"</p>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="review-card">
+                            <h4>Mark Lee</h4>
+                            <p><strong>Rating:</strong> ★★★☆☆</p>
+                            <p>"It was a fun experience, but some puzzles were a bit too difficult. Overall, still a great time with friends!"</p>
+                        </div>
+
+                        <!-- Review 4 -->
+                        <div class="review-card">
+                            <h4>Amy Adams</h4>
+                            <p><strong>Rating:</strong> ★★★★★</p>
+                            <p>"Loved it! The escape room really made us think, and we had a great time working together. Will definitely come back!"</p>
+                        </div>
+
+                        <!-- Review 5 -->
+                        <div class="review-card">
+                            <h4>Chris Morgan</h4>
+                            <p><strong>Rating:</strong> ★★★☆☆</p>
+                            <p>"The puzzles were interesting but could have been a little more challenging. Still, a good time with friends."</p>
+                        </div>
+
+                        <!-- Review 6 -->
+                        <div class="review-card">
+                            <h4>Linda White</h4>
+                            <p><strong>Rating:</strong> ★★★★★</p>
+                            <p>"One of the best escape rooms I’ve done! The story and puzzles were so engaging. Highly recommend to anyone!"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Submission Form -->
+                <div id="review-form" class="review-form">
+                    <h3>Submit Your Review</h3>
+                    <form id="review-submission-form">
+                        <div class="form-field">
+                            <label for="user-name">Your Name:</label>
+                            <input type="text" id="user-name" name="user-name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="escape-room">Escape Room Played:</label>
+                            <select id="escape-room" name="escape-room" required>
+                                <option value="" disabled selected>Select the escape room</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="review">Your Review:</label>
+                            <textarea id="review" name="review" placeholder="Enter your review here" rows="5" required></textarea>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="rating">Rating:</label>
+                            <select id="rating" name="rating" required>
+                                <option value="5">★★★★★</option>
+                                <option value="4">★★★★☆</option>
+                                <option value="3">★★★☆☆</option>
+                                <option value="2">★★☆☆☆</option>
+                                <option value="1">★☆☆☆☆</option>
+                            </select>
+                        </div>
+
+                        <button type="submit">Submit Review</button>
+                    </form>
+                </div>
+
+                <!-- Modal Structure -->
+                <div id="review-modal" class="modal">
+                    <div class="modal-content">
+                        <span class="close-btn">&times;</span>
+                        <h2>Thank You for Your Review!</h2>
+                        <p>Your review has been successfully submitted.</p>
+                        <img src="anime-character.jpg" alt="Anime Character" class="anime-image">
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="about" class="section hidden">
+                <div class="section-intro">
+                    <p class="eyebrow">How it works</p>
+                    <h3>About Our Escape Rooms</h3>
+                </div>
+                <p>Experience the thrill of solving puzzles, uncovering clues, and escaping themed rooms in real-time. Perfect for gamers, puzzle enthusiasts, and team-building groups!</p>
+                
+                <h4>What is a Virtual Escape Room?</h4>
+                <p>A virtual escape room is a fun and immersive online game where you and your team solve puzzles, decipher clues, and complete challenges to "escape" from a themed scenario. Think of it as a digital version of a real-life escape room – but one that you can play from anywhere, whether you're at home, at work, or on the go!</p>
+                <p>Our Virtual Escape Room offers a unique multiplayer experience that brings people together in an exciting and interactive way.</p>
+            
+                <h4>How Does It Work?</h4>
+                <ul>
+                    <li><strong>Pick Your Theme:</strong> Choose from a variety of exciting rooms, each with its own storyline and challenges – from solving a mysterious crime to escaping a haunted castle or defusing a ticking time bomb.</li>
+                    <li><strong>Form a Team or Join One:</strong> Play with friends, family, or colleagues. You can also team up with other players around the world to collaborate in solving puzzles.</li>
+                    <li><strong>Solve Puzzles & Find Clues:</strong> Use your observation, logic, and teamwork skills to uncover hidden clues, unlock doors, and solve riddles. Some challenges require keen attention to detail, while others might test your ability to think outside the box.</li>
+                    <li><strong>Race Against the Clock:</strong> Most rooms are timed, adding an extra layer of excitement as you work against the countdown to escape.</li>
+                    <li><strong>Climb the Leaderboard:</strong> Compete with other teams by finishing quickly and earning points for clever solutions.</li>
+                </ul>
+            
+                <h4>Who Is It For?</h4>
+                <ul>
+                    <li><strong>Escape Room Enthusiasts:</strong> If you love solving puzzles and exploring mysteries, this is your playground.</li>
+                    <li><strong>Gamers:</strong> Dive into an engaging experience that combines strategy, adventure, and teamwork.</li>
+                    <li><strong>Friends & Families:</strong> A perfect way to connect with loved ones and share memorable moments.</li>
+                    <li><strong>Team-Building Groups:</strong> Strengthen your collaboration skills while having fun.</li>
+                </ul>
+            
+                <h4>Why Choose Our Virtual Escape Room?</h4>
+                <ul>
+                    <li><strong>Interactive Gameplay:</strong> Enjoy real-time interactions and teamwork to solve puzzles collaboratively.</li>
+                    <li><strong>Immersive Themes:</strong> Each room is carefully designed to transport you into a thrilling adventure.</li>
+                    <li><strong>Accessible Anywhere:</strong> All you need is an internet connection and your favorite device to play.</li>
+                    <li><strong>Fun for All Skill Levels:</strong> Whether you’re a beginner or an experienced player, our escape rooms offer challenges for everyone.</li>
+                </ul>
+            
+                <h4>How to Get Started?</h4>
+                <ul>
+                    <li><strong>Sign Up or Log In:</strong> Create an account to access your personalized escape room dashboard.</li>
+                    <li><strong>Browse Themes:</strong> Pick a room that sparks your curiosity or matches your team’s interest.</li>
+                    <li><strong>Invite Your Team:</strong> Share the link with friends or join an existing game to start playing.</li>
+                    <li><strong>Start the Adventure:</strong> Solve puzzles, crack codes, and escape before time runs out!</li>
+                </ul>
+            
+                <h4>Ready to Escape the Ordinary?</h4>
+                <p>Join our Virtual Escape Room for an unforgettable adventure filled with mystery, challenge, and excitement. Whether you’re solving clues with your closest friends or competing against teams worldwide, it’s time to test your wits and teamwork!</p>
+            
+                <a href="#rooms" class="btn-start-now">Start Now!</a>
+            </section>
+            
+
+            <section id="rooms" class="section hidden">
+                <div class="section-intro">
+                    <p class="eyebrow">Choose your challenge</p>
+                    <h3>Choose Your Adventure</h3>
+                </div>
+                <div class="room-cards" id="room-cards">
+                    <div class="room-card">
+                        <img src="image1.jpg" alt="Haunted Mansion">
+                        <h4>Haunted Mansion</h4>
+                        <p>Can you escape the clutches of the mansion’s ghosts?</p>
+                    </div>
+                    <div class="room-card">
+                        <img src="image2.jpg" alt="Treasure Island">
+                        <h4>Treasure Island</h4>
+                        <p>Discover the hidden treasure before time runs out!</p>
+                    </div>
+                    <div class="room-card">
+                        <img src="image3.jpg" alt="Mystery Lab">
+                        <h4>Mystery Lab</h4>
+                        <p>Uncover the scientist’s secrets and escape the lab!</p>
+                    </div>
+                    <div class="room-card">
+                        <img src="image4.jpg" alt="Mystic Forest">
+                        <h4>Mystic Forest</h4>
+                        <p>Navigate through the enchanted woods and uncover its hidden secrets!</p>
+                    </div>
+                    
+                    <div class="room-card">
+                        <img src="image5.jpg" alt="Ancient Pyramid">
+                        <h4>Ancient Pyramid</h4>
+                        <p>Explore the mysterious tombs and solve ancient riddles to escape!</p>
+                    </div>
+                    
+                    <div class="room-card">
+                        <img src="image6.jpg" alt="Time Travel Paradox">
+                        <h4>Time Travel Paradox</h4>
+                        <p>Jump through time periods to fix the timeline and find your way back!</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="leaderboard" class="section hidden">
+                <div class="section-intro">
+                    <p class="eyebrow">Fastest teams</p>
+                    <h3>Leaderboard</h3>
+                </div>
+                <div id="leaderboard-container">
+                    <ul>
+                        <li>Team Alpha - 45 mins</li>
+                        <li>The Brainiacs - 50 mins</li>
+                        <li>Escape Masters - 55 mins</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="join" class="section hidden">
+                <div class="section-intro">
+                    <p class="eyebrow">Book your run</p>
+                    <h3>Plan or Join a Room</h3>
+                    <p>Choose an adventure, create a session code, or join a team that already has one.</p>
+                </div>
+                <form id="join-form">
+                    <div class="form-field">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="team-name">Team Name:</label>
+                        <input type="text" id="team-name" placeholder="Enter your team name">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter host email">
+                    </div>
+                    
+                    <div class="form-field">
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" min="8" placeholder="Enter your age" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="player-count">Players:</label>
+                        <input type="number" id="player-count" min="1" max="6" value="1" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="scheduled-at">Date and Time:</label>
+                        <input type="datetime-local" id="scheduled-at">
+                    </div>
+                    
+                    <div class="form-field">
+                        <label for="room-type">Room Type:</label>
+                        <select id="room-type" required>
+                            <option value="" disabled selected>Select a room type</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-field">
+                        <label for="room-id">Room Code:</label>
+                        <input type="text" id="room-id" placeholder="Optional: enter an existing code to join">
+                    </div>
+                    
+                    <button type="submit">Join</button>
+                </form>
+
+                <!-- Popup Section -->
+                <div id="popup" class="hidden">
+                    <img id="loading-animation" src="loading.gif" alt="Loading..." />
+                    <p id="popup-message"></p>
+                </div>
+                
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2024 Virtual Escape Room. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "virtual-escape-room-website",
+  "version": "1.0.0",
+  "description": "A working virtual escape room planning website with a lightweight Node backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "escape-room",
+    "node",
+    "backend"
+  ],
+  "author": "",
+  "license": "MIT"
+}

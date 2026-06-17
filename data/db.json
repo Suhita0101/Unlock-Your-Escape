@@ -1,0 +1,132 @@
+{
+  "rooms": [
+    {
+      "id": "haunted-mansion",
+      "name": "Haunted Mansion",
+      "description": "Can you escape the clutches of the mansion's ghosts?",
+      "image": "image1.jpg",
+      "durationMinutes": 60,
+      "difficulty": "Spooky",
+      "capacity": 6
+    },
+    {
+      "id": "treasure-island",
+      "name": "Treasure Island",
+      "description": "Discover the hidden treasure before time runs out!",
+      "image": "image2.jpg",
+      "durationMinutes": 55,
+      "difficulty": "Adventurous",
+      "capacity": 5
+    },
+    {
+      "id": "mystery-lab",
+      "name": "Mystery Lab",
+      "description": "Uncover the scientist's secrets and escape the lab!",
+      "image": "image3.jpg",
+      "durationMinutes": 50,
+      "difficulty": "Challenging",
+      "capacity": 6
+    },
+    {
+      "id": "mystic-forest",
+      "name": "Mystic Forest",
+      "description": "Navigate through the enchanted woods and uncover its hidden secrets!",
+      "image": "image4.jpg",
+      "durationMinutes": 60,
+      "difficulty": "Balanced",
+      "capacity": 4
+    },
+    {
+      "id": "ancient-pyramid",
+      "name": "Ancient Pyramid",
+      "description": "Explore mysterious tombs and solve ancient riddles to escape!",
+      "image": "image5.jpg",
+      "durationMinutes": 65,
+      "difficulty": "Hard",
+      "capacity": 6
+    },
+    {
+      "id": "time-travel-paradox",
+      "name": "Time Travel Paradox",
+      "description": "Jump through time periods to fix the timeline and find your way back!",
+      "image": "image6.jpg",
+      "durationMinutes": 45,
+      "difficulty": "Fast-paced",
+      "capacity": 5
+    }
+  ],
+  "reviews": [
+    {
+      "id": "seed-review-1",
+      "name": "John Doe",
+      "roomId": "haunted-mansion",
+      "roomName": "Haunted Mansion",
+      "rating": 4,
+      "text": "This escape room is amazing! The puzzles were challenging but fun, and the atmosphere was so immersive. Highly recommend!",
+      "createdAt": "2024-12-30T12:00:00.000Z"
+    },
+    {
+      "id": "seed-review-2",
+      "name": "Jane Smith",
+      "roomId": "treasure-island",
+      "roomName": "Treasure Island",
+      "rating": 5,
+      "text": "Had a blast! The teamwork required for the puzzles made it so much more enjoyable. Can't wait for the next one!",
+      "createdAt": "2024-12-30T12:05:00.000Z"
+    },
+    {
+      "id": "seed-review-3",
+      "name": "Mark Lee",
+      "roomId": "mystery-lab",
+      "roomName": "Mystery Lab",
+      "rating": 3,
+      "text": "It was a fun experience, but some puzzles were a bit too difficult. Overall, still a great time with friends!",
+      "createdAt": "2024-12-30T12:10:00.000Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "da002cb2-cb47-41ee-92ee-ac03e850e77a",
+      "code": "0F9E54",
+      "roomId": "haunted-mansion",
+      "roomName": "Haunted Mansion",
+      "hostName": "Eria",
+      "teamName": "Exe",
+      "email": "perkusemail2005@gmail.com",
+      "playerCount": 1,
+      "scheduledAt": "2026-06-10T15:32",
+      "status": "planned",
+      "players": [
+        {
+          "name": "Eria",
+          "age": 34,
+          "joinedAt": "2026-06-10T22:32:22.239Z"
+        }
+      ],
+      "createdAt": "2026-06-10T22:32:22.240Z"
+    }
+  ],
+  "leaderboard": [
+    {
+      "id": "seed-score-1",
+      "teamName": "Team Alpha",
+      "roomName": "Mystery Lab",
+      "timeMinutes": 45,
+      "completedAt": "2024-12-30T13:00:00.000Z"
+    },
+    {
+      "id": "seed-score-2",
+      "teamName": "The Brainiacs",
+      "roomName": "Haunted Mansion",
+      "timeMinutes": 50,
+      "completedAt": "2024-12-30T13:05:00.000Z"
+    },
+    {
+      "id": "seed-score-3",
+      "teamName": "Escape Masters",
+      "roomName": "Treasure Island",
+      "timeMinutes": 55,
+      "completedAt": "2024-12-30T13:10:00.000Z"
+    }
+  ]
+}
